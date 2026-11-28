@@ -49,9 +49,9 @@ dagshub.init(
     mlflow=True
 )
 
-# os.environ["MLFLOW_TRACKING_URI"]="https://dagshub.com/hardik2703/networksecurity.mlflow"
-# os.environ["MLFLOW_TRACKING_USERNAME"]="hardik2703"
-# os.environ["MLFLOW_TRACKING_PASSWORD"]="YOUR_TOKEN"
+os.environ["MLFLOW_TRACKING_URI"]="https://dagshub.com/hardik2703/networksecurity.mlflow"
+os.environ["MLFLOW_TRACKING_USERNAME"]="hardik2703"
+os.environ["MLFLOW_TRACKING_PASSWORD"]="YOUR_TOKEN"
 
 
 class ModelTrainer:
@@ -74,7 +74,7 @@ class ModelTrainer:
         classification_train_metric,
         classification_test_metric
     ):
-        # mlflow.set_registry_uri("https://dagshub.com/hardik2703/networksecurity.mlflow")
+        mlflow.set_registry_uri("https://dagshub.com/hardik2703/networksecurity.mlflow")
 
         tracking_url_type_store = urlparse(
             mlflow.get_tracking_uri()
